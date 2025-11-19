@@ -20,3 +20,10 @@
 ERROR: Exception in ASGI application
 ```
 pip install "pydantic==2.10.6"
+
+------
+
+```
+ImportError: cannot import name ‘LlamaFlashAttention2‘ from ‘transformers.models.llama.modeling_llam
+```
+pip install "transformers==4.47.1"
