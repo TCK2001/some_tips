@@ -12,6 +12,10 @@
 5. 打開 `CMD`
 6. 輸入 `ipconfig /flushdns` 即可
 
+
+------ 
+
+
 ```
 ERROR: Exception in ASGI application
 ```
